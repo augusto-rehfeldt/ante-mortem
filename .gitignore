@@ -1,0 +1,6 @@
+artifacts/
+__pycache__/
+.codegraph/
+.claude/
+*.lnk
+*.log
